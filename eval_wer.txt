@@ -1,0 +1,14 @@
+{
+  "reference": {
+    "words": 118,
+    "hesitations": 4
+  },
+  "with filler prompt": {
+    "wer": 0.0678,
+    "hesitations_found": 3
+  },
+  "without filler prompt": {
+    "wer": 0.0932,
+    "hesitations_found": 0
+  }
+}

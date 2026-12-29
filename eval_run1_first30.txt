@@ -1,0 +1,24 @@
+{
+  "claims only": {
+    "part_accuracy": 0.85,
+    "false_credit": 7,
+    "missed_credit": 11,
+    "present_parts": 64,
+    "absent_parts": 56,
+    "exact_score": "19/30",
+    "mean_abs_score_error": 15.0
+  },
+  "with quote check": {
+    "part_accuracy": 0.85,
+    "false_credit": 7,
+    "missed_credit": 11,
+    "present_parts": 64,
+    "absent_parts": 56,
+    "exact_score": "19/30",
+    "mean_abs_score_error": 15.0
+  },
+  "quotes_rejected_by_guardrail": 0,
+  "evidence_on_correct_sentence": "53/53",
+  "n_answers": 30,
+  "empty_replies": 0
+}
